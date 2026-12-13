@@ -1,7 +1,11 @@
+import NexaLabLogo from '../assets/nexalab-logo.svg'
+
 const Navbar = () => (
   <nav className="fixed top-0 left-0 right-0 z-50 flex items-center justify-between px-8 py-5"
     style={{ background: 'linear-gradient(to bottom, rgba(4,13,26,0.95), transparent)', backdropFilter: 'blur(8px)' }}>
-    <span className="font-display text-white text-lg tracking-widest">EK</span>
+    <a href="#about" aria-label="NexaLab Technologies home">
+      <img src={NexaLabLogo} alt="NexaLab Technologies" className="h-12 w-auto" />
+    </a>
     <div className="hidden md:flex items-center gap-8">
       {['About','Skills','Projects','Education'].map(s => (
         <a key={s} href={`#${s.toLowerCase()}`} className="nav-link">{s}</a>

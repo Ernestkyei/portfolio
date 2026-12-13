@@ -1,6 +1,7 @@
 const About = () => (
-  <section className="py-28 px-8 max-w-5xl mx-auto" id="about">
-    <div className="grid md:grid-cols-2 gap-16 items-center">
+  <section className="py-24 px-6 sm:px-8 w-full" id="about">
+    {/* Changed max-w-5xl to max-w-7xl to align with your Hero section */}
+    <div className="mx-auto max-w-7xl grid md:grid-cols-2 gap-16 items-center">
       <div>
         <div className="section-line">About me</div>
         <h2 className="font-display text-4xl text-white mb-6 leading-snug">
