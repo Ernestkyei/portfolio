@@ -9,14 +9,10 @@ const Navbar = () => (
         <img src={NexaLabLogo} alt="NexaLab Technologies" className="h-12 w-auto" />
       </a>
       <div className="hidden md:flex items-center gap-8">
-        {['About','Skills','Projects','Education','Contact'].map(s => (
+        {['About','Skills','Projects','Education', 'Experience'].map(s => (
           <a key={s} href={`#${s.toLowerCase()}`} className="nav-link">{s}</a>
         ))}
       </div>
-      <a href="mailto:kyeiernest86@email.com"
-        className="text-xs tracking-widest uppercase px-5 py-2.5 border border-accent/40 text-accent hover:bg-accent hover:text-white transition-all duration-300 rounded-sm">
-        Contact
-      </a>
     </div>
   </nav>
 )
