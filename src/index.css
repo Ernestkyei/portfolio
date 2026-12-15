@@ -152,3 +152,11 @@ body {
     color: #fff;
   }
 }
+
+.font-display {
+  font-family: 'Playfair Display', serif;
+}
+
+.text-accent {
+  color: #4A90D9;
+}

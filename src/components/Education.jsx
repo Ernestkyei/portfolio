@@ -1,60 +1,51 @@
+const education = [
+  {
+    degree: 'Master of Science (M.Sc.) in Computer Science',
+    period: 'Sep 2027 – Expected',
+    school: 'Memorial University of Newfoundland',
+    location: "St. John's, NL, Canada",
+    description:
+      'Admitted to the full-time Master of Science in Computer Science programme for Fall 2027. The programme will provide advanced study in computer science, software engineering, and modern computing systems.',
+  },
+  {
+    degree: 'Bachelor of Science in Software Development',
+    period: 'Sep 2023 – Jun 2026',
+    school: 'Brigham Young University–Idaho',
+    location: 'Rexburg, Idaho, United States',
+    description:
+      'Completed a bachelor’s degree focused on software development, programming, application design, and software engineering practices. Developed practical skills in building, testing, and maintaining software applications.',
+  },
+  {
+    degree: 'Diploma in Database Technology',
+    period: 'Sep 2015 – Dec 2016',
+    school: 'IPMC College of Technology',
+    location: 'Accra, Ghana',
+    description:
+      'Completed diploma studies in Database Technology, gaining foundational knowledge of database design, SQL, data management, and information systems.',
+  },
+]
+
 const Education = () => (
   <section className="py-24 px-6 sm:px-8 w-full" id="education">
-    {/* Changed max-w-5xl to max-w-7xl to align with the rest of the sections */}
     <div className="mx-auto max-w-7xl">
       <div className="section-line">Education</div>
-      <h2 className="font-display text-4xl text-white mb-12">Academic background</h2>
-      
-      <div className="flex flex-col gap-6">
+      <h2 className="font-display text-4xl text-white mb-4">Educational Journey</h2>
+      <p className="text-white/60 max-w-2xl mb-12">
+        My academic journey has provided a foundation in software development, database technology, and computer science, supporting my continued growth as a software engineer.
+      </p>
 
-        {/* Brigham Young University */}
-        <div className="flex gap-6 items-start p-7 rounded-sm"
-          style={{ background: 'rgba(255,255,255,0.03)', border: '1px solid rgba(255,255,255,0.07)', borderLeft: '2px solid #4A90D9' }}>
-          <div className="w-12 h-12 flex items-center justify-center rounded-sm flex-shrink-0"
-            style={{ background: 'rgba(74,144,217,0.1)', border: '1px solid rgba(74,144,217,0.2)' }}>
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#4A90D9" strokeWidth="1.5">
-              <path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 2 2 3 6 3s6-1 6-3v-5"/>
-            </svg>
+      <div className="flex flex-col gap-8">
+        {education.map((item) => (
+          <div key={item.degree} className="border border-white/10 rounded-2xl p-6">
+            <div className="flex flex-wrap justify-between gap-2">
+              <h3 className="text-white text-xl font-semibold">{item.degree}</h3>
+              <span className="text-accent text-sm">{item.period}</span>
+            </div>
+            <div className="text-white font-medium mt-1">{item.school}</div>
+            <div className="text-white/50 text-sm">{item.location}</div>
+            <p className="text-white/60 mt-3">{item.description}</p>
           </div>
-          <div>
-            <div className="text-white font-medium text-lg mb-1">Brigham Young University - Idaho</div>
-            <div className="text-white/50 text-sm mb-2">BSc Software Development</div>
-            <div className="text-accent text-xs tracking-widest uppercase">2023 — 2026</div>
-          </div>
-        </div>
-
-        {/* University of Energy and Natural Resource */}
-        <div className="flex gap-6 items-start p-7 rounded-sm"
-          style={{ background: 'rgba(255,255,255,0.03)', border: '1px solid rgba(255,255,255,0.07)', borderLeft: '2px solid #4A90D9' }}>
-          <div className="w-12 h-12 flex items-center justify-center rounded-sm flex-shrink-0"
-            style={{ background: 'rgba(74,144,217,0.1)', border: '1px solid rgba(74,144,217,0.2)' }}>
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#4A90D9" strokeWidth="1.5">
-              <path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 2 2 3 6 3s6-1 6-3v-5"/>
-            </svg>
-          </div>
-          <div>
-            <div className="text-white font-medium text-lg mb-1">University of Energy and Natural Resources</div>
-            <div className="text-white/50 text-sm mb-2">BSc Computer Science</div>
-            <div className="text-accent text-xs tracking-widest uppercase">2020 — 2024</div>
-          </div>
-        </div>
-
-        {/* IMPC College of Technology */}
-        <div className="flex gap-6 items-start p-7 rounded-sm"
-          style={{ background: 'rgba(255,255,255,0.03)', border: '1px solid rgba(255,255,255,0.07)', borderLeft: '2px solid #4A90D9' }}>
-          <div className="w-12 h-12 flex items-center justify-center rounded-sm flex-shrink-0"
-            style={{ background: 'rgba(74,144,217,0.1)', border: '1px solid rgba(74,144,217,0.2)' }}>
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#4A90D9" strokeWidth="1.5">
-              <path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 2 2 3 6 3s6-1 6-3v-5"/>
-            </svg>
-          </div>
-          <div>
-            <div className="text-white font-medium text-lg mb-1">IMPC College of Technology</div>
-            <div className="text-white/50 text-sm mb-2">Diploma in Database Technology</div>
-            <div className="text-accent text-xs tracking-widest uppercase">2015 — 2017</div>
-          </div>
-        </div>
-
+        ))}
       </div>
     </div>
   </section>

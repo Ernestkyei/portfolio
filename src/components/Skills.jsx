@@ -1,24 +1,31 @@
 const skillGroups = [
   {
-    category: 'Front-End',
-    skills: ['HTML', 'CSS', 'JavaScript', 'React', 'TypeScript', 'Next.js'],
+    category: 'Front-End Development',
+    skills: ['HTML5', 'CSS3', 'JavaScript', 'TypeScript', 'React', 'Next.js', 'Responsive Web Design'],
   },
   {
-    category: 'Back-End',
-    skills: ['Node.js', 'Express.js', 'Laravel', 'PostgreSQL', 'MongoDB'],
+    category: 'Back-End Development',
+    skills: ['Node.js', 'Express.js', 'NestJS', 'RESTful APIs', 'Authentication & Authorization', 'Role-Based Access Control'],
   },
   {
-    category: 'Other Skills',
+    category: 'Databases & Data Management',
+    skills: ['PostgreSQL', 'MongoDB', 'Database Design', 'SQL', 'Data Modelling'],
+  },
+  {
+    category: 'Tools, Deployment & Integration',
+    skills: ['Git', 'GitHub', 'Docker', 'Render', 'CI/CD', 'Third-Party API Integration', 'Paystack', 'Gmail API'],
+  },
+  {
+    category: 'Engineering & Professional Skills',
     skills: [
-      'Responsive Web Design',
-      'RESTful APIs',
-      'Git / GitHub',
-      'Problem-Solving',
-      'UI/UX Design',
+      'Software Architecture',
+      'System Design',
       'Test-Driven Development',
-      'Collaboration',
-      'Project Management',
-      'DevOps & Deployment',
+      'Problem-Solving',
+      'Debugging & Troubleshooting',
+      'Technical Project Management',
+      'Team Collaboration',
+      'Product Development',
     ],
   },
 ]
