@@ -13,6 +13,14 @@ body {
   font-family: 'DM Sans', sans-serif;
   background-color: #040D1A;
   color: #fff;
+  background-image:
+    radial-gradient(ellipse 80% 60vh at 50% 0%, rgba(74, 144, 217, 0.12) 0%, transparent 70%),
+    linear-gradient(rgba(74, 144, 217, 0.015) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(74, 144, 217, 0.015) 1px, transparent 1px);
+  background-position: center top, left top, left top;
+  background-repeat: no-repeat, repeat, repeat;
+  background-size: auto, 60px 60px, 60px 60px;
+  background-attachment: scroll;
 }
 
 @keyframes fadeUp {

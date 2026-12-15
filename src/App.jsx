@@ -1,5 +1,6 @@
 import Navbar from './components/Navbar'
 import Hero from './components/Hero'
+import ProductsShowcase from './components/ProductsShowcase'
 import Skills from './components/Skills'
 import Experience from './components/Experience'
 import Projects from './components/Projects'
@@ -12,6 +13,7 @@ function App() {
     <div className="min-h-screen">
       <Navbar />
       <Hero />
+      <ProductsShowcase />
       <Skills />
       <Experience />
       <Projects />

@@ -6,24 +6,6 @@ const Hero = () => (
     className="relative min-h-[70vh] flex items-center justify-center overflow-hidden"
     id="about"
   >
-    {/* Background Effects */}
-    <div
-      className="absolute inset-0"
-      style={{
-        background:
-          'radial-gradient(ellipse 80% 60% at 50% 0%, rgba(74,144,217,0.12) 0%, transparent 70%)',
-      }}
-    />
-
-    <div
-      className="absolute inset-0 opacity-5"
-      style={{
-        backgroundImage:
-          'linear-gradient(rgba(74,144,217,0.3) 1px, transparent 1px), linear-gradient(90deg, rgba(74,144,217,0.3) 1px, transparent 1px)',
-        backgroundSize: '60px 60px',
-      }}
-    />
-
     <div className="relative z-10 max-w-7xl mx-auto px-6 sm:px-8 pt-24 sm:pt-28 pb-16 w-full">
       <div className="grid lg:grid-cols-[1.4fr_1fr] gap-12 items-center">
 

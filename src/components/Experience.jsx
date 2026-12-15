@@ -1,7 +1,6 @@
 
 const experience = [
   {
-    category: 'Business Ownership & Leadership',
     positions: [
       {
         title: 'Founder & CEO',
@@ -13,7 +12,6 @@ const experience = [
     ],
   },
   {
-    category: 'Professional Employment',
     positions: [
       {
         title: 'Backend Developer',
@@ -45,9 +43,7 @@ const Experience = () => (
     <div className="mx-auto max-w-7xl">
       <div className="section-line">Experience</div>
 
-      <h2 className="mb-5 font-display text-4xl text-white">
-        Professional Experience
-      </h2>
+      
 
       <p className="mb-12 max-w-3xl text-base text-white/60 leading-relaxed font-light">
         My professional background spans software engineering,
