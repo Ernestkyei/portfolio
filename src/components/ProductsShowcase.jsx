@@ -4,17 +4,17 @@ export default function ProductsShowcase() {
   const products = [
     {
       title: "NexaPOS",
-      subtitle: "Point of Sale & Business Management",
+      subtitle: "Point of Sale",
       status: "Live",
-      desc: "A comprehensive Point of Sale and business management platform for retail stores, restaurants, pharmacies, and supermarkets. Built with offline-first reliability for African SMEs, handling high-volume sales, real-time inventory tracking, employee shifts, and detailed financial reporting.",
+      desc: "A complete point-of-sale and business management platform for retail stores, restaurants, and pharmacies. Manage sales, inventory, and daily operations from one place, with offline-first reliability to keep your business moving even when your internet connection is unavailable. Built-in financial reporting helps you track performance and make informed decisions.",
       link: "https://nexalab.com/products/pos",
       image: "/images/hero/NexaLabPOS.jpeg",
     },
     {
       title: "NexaEDU",
-      subtitle: "School Management System",
+      subtitle: "School Management",
       status: "Live",
-      desc: "A complete School Management System (SaaS) built for private schools, academies, and colleges. Manages student enrollment, academic grading, fee collection, and provides dedicated portals for administrators, teachers, students, and parents from one centralized dashboard.",
+      desc: "A complete school management system for private schools and academies. Simplify student enrollment, attendance, grading, fee collection, and day-to-day administration in one platform. Dedicated parent portals make it easier to follow student progress, while clear records help staff and school leaders stay organised.",
       link: "https://nexalab.com/products/edu",
       image: "/images/hero/nexapos-poster.jpg",
     },
@@ -30,8 +30,8 @@ export default function ProductsShowcase() {
             Software Products
           </h2>
 
-          <p className="mt-4 text-base text-white/60 leading-relaxed font-light">
-            At NexaLab Technologies, we develop practical, scalable software products that help businesses, schools and organisations streamline operations, manage information and deliver better services.
+          <p className="mt-4 text-base text-white/60 leading-relaxed font-medium">
+            At NexaLab Technologies, we build practical, scalable software that helps businesses and schools simplify everyday work. Our products bring essential tools into one place, reduce manual tasks, and give teams clearer information to support better decisions as they grow.
           </p>
         </div>
 
@@ -43,41 +43,53 @@ export default function ProductsShowcase() {
               href={product.link}
               target="_blank"
               rel="noopener noreferrer"
-              className="group bg-white/5 rounded-lg overflow-hidden border border-white/10 hover:border-white/20 transition-all duration-300"
+              className="group flex flex-col overflow-hidden rounded-xl border border-white/10 bg-[#0a0f1c] shadow-sm transition-all duration-300 hover:border-white/20 w-full"
             >
-              <div className="relative w-full h-44 bg-gray-800 overflow-hidden">
+              {/* Top Dark Image Cap */}
+              <div className="relative h-44 w-full bg-[#1e293b] flex items-center justify-center overflow-hidden">
                 <img
                   src={product.image}
                   alt={product.title}
-                  className="object-cover w-full h-full transition-all duration-300 group-hover:scale-105"
+                  className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
                   onError={(e) => {
                     e.currentTarget.onerror = null;
-                    e.currentTarget.src =
-                      "https://placehold.co/600x400/1a1a2e/4a90e2?text=Preview+Coming+Soon";
+                    e.currentTarget.style.display = 'none';
+                    e.currentTarget.nextSibling.style.display = 'block';
                   }}
                 />
+                <span 
+                  style={{ display: 'none' }}
+                  className="text-slate-400 text-2xl font-bold tracking-wide"
+                >
+                  Product Image
+                </span>
 
-                <span className="absolute top-2 right-2 bg-green-500/90 text-white text-xs px-2 py-0.5 rounded-full flex items-center gap-1">
+                {/* Category/Subtitle Pill */}
+                <span className="absolute top-3 left-3 rounded-full bg-white/10 backdrop-blur px-3 py-1 text-[10px] font-bold text-white border border-white/20">
+                  {product.subtitle}
+                </span>
+
+                {/* Live Badge */}
+                <span className="absolute top-3 right-3 bg-green-500/90 text-white text-[10px] px-2 py-0.5 rounded-full flex items-center gap-1">
                   <span className="w-1.5 h-1.5 bg-white rounded-full animate-pulse"></span>
                   {product.status}
                 </span>
               </div>
 
-              <div className="p-4">
-                <span className="text-xs text-blue-400 tracking-wider uppercase font-medium">
-                  {product.subtitle}
-                </span>
-
-                <h3 className="text-white font-semibold mt-1.5 mb-2 text-lg">
+              {/* Bottom Dark Content */}
+              <div className="p-5 flex flex-col flex-1 bg-[#0a0f1c]">
+                <h3 className="text-base font-bold text-white mb-1">
                   {product.title}
                 </h3>
-
-                <p className="text-white/50 text-sm leading-relaxed mb-3 line-clamp-3">
+                <p className="text-sm font-medium text-white/60 leading-relaxed mb-4 flex-1">
                   {product.desc}
                 </p>
 
-                <div className="flex gap-2 flex-wrap">
-                  <span className="inline-flex items-center gap-2 text-sm px-3 py-1.5 bg-blue-500 group-hover:bg-blue-600 text-white rounded transition-colors">
+                <div className="flex items-center justify-between pt-3 border-t border-white/10">
+                  <span className="text-xs font-semibold text-white/40 uppercase tracking-wider">
+                    Commercial SaaS
+                  </span>
+                  <span className="inline-flex items-center gap-1.5 rounded-md bg-blue-500 px-3.5 py-2 text-xs font-semibold text-white transition-colors group-hover:bg-blue-600">
                     Explore Product
                     <ArrowUpRight size={14} />
                   </span>
