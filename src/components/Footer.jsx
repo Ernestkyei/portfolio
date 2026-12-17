@@ -6,7 +6,7 @@ const Footer = () => (
   >
     <div className="max-w-5xl mx-auto flex items-center justify-center">
       <span className="font-display text-white/30 text-sm text-center">
-        © 2026 Ernest Nkansah Kyei· NexaLab Technologies Limited
+        © 2026 Ernest Nkansah Kyei· NexaLab Technologies
       </span>
     </div>
   </footer>

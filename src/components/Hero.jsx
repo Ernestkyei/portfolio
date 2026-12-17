@@ -22,7 +22,7 @@ const Hero = () => (
 
           {/* Professional Title */}
           <p className="text-xl sm:text-2xl text-[#14a39d] font-medium mb-6">
-            Founder &amp; CEO, NexaLab Technologies Limited
+            Founder &amp; CEO, NexaLab Technologies
           </p>
 
           {/* Professional Introduction */}
