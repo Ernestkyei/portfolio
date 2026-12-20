@@ -1,5 +1,6 @@
 import { ArrowUpRight } from "lucide-react";
 import nexaposImage from "../assets/NEXAPOS.jpeg";
+import nexeduImage from "../assets/NEXAEDU.jpeg";
 
 export default function ProductsShowcase() {
   const products = [
@@ -17,7 +18,7 @@ export default function ProductsShowcase() {
       status: "Live",
       desc: "A complete school management system for private schools and academies. Simplify student enrollment, attendance, grading, fee collection, and day-to-day administration in one platform. Dedicated parent portals make it easier to follow student progress, while clear records help staff and school leaders stay organised.",
       link: "https://nexalab.com/products/edu",
-      image: "/images/hero/nexapos-poster.jpg",
+      image: nexeduImage,
     },
   ];
 
@@ -47,11 +48,17 @@ export default function ProductsShowcase() {
               className="group flex flex-col overflow-hidden rounded-xl border border-white/10 bg-[#0a0f1c] shadow-sm transition-all duration-300 hover:border-white/20 w-full"
             >
               {/* Top Dark Image Cap */}
-              <div className="relative h-44 w-full bg-[#1e293b] flex items-center justify-center overflow-hidden">
+              <div
+                className={`relative w-full bg-[#1e293b] flex items-center justify-center overflow-hidden ${
+                  product.title === "NexaEDU" ? "h-52" : "h-44"
+                }`}
+              >
                 <img
                   src={product.image}
                   alt={product.title}
-                  className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
+                  className={`h-full w-full transition-transform duration-300 group-hover:scale-105 ${
+                    product.title === "NexaEDU" ? "object-contain" : "object-cover"
+                  }`}
                   onError={(e) => {
                     e.currentTarget.onerror = null;
                     e.currentTarget.style.display = 'none';
