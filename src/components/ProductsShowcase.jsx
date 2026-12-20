@@ -48,17 +48,11 @@ export default function ProductsShowcase() {
               className="group flex flex-col overflow-hidden rounded-xl border border-white/10 bg-[#0a0f1c] shadow-sm transition-all duration-300 hover:border-white/20 w-full"
             >
               {/* Top Dark Image Cap */}
-              <div
-                className={`relative w-full bg-[#1e293b] flex items-center justify-center overflow-hidden ${
-                  product.title === "NexaEDU" ? "h-52" : "h-44"
-                }`}
-              >
+              <div className="relative h-44 w-full bg-[#1e293b] flex items-center justify-center overflow-hidden">
                 <img
                   src={product.image}
                   alt={product.title}
-                  className={`h-full w-full transition-transform duration-300 group-hover:scale-105 ${
-                    product.title === "NexaEDU" ? "object-contain" : "object-cover"
-                  }`}
+                  className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
                   onError={(e) => {
                     e.currentTarget.onerror = null;
                     e.currentTarget.style.display = 'none';
