@@ -1,4 +1,5 @@
 import { ArrowUpRight } from "lucide-react";
+import nexaposImage from "../assets/NEXAPOS.jpeg";
 
 export default function ProductsShowcase() {
   const products = [
@@ -7,8 +8,8 @@ export default function ProductsShowcase() {
       subtitle: "Point of Sale",
       status: "Live",
       desc: "A complete point-of-sale and business management platform for retail stores, restaurants, and pharmacies. Manage sales, inventory, and daily operations from one place, with offline-first reliability to keep your business moving even when your internet connection is unavailable. Built-in financial reporting helps you track performance and make informed decisions.",
-      link: "https://nexalab.com/products/pos",
-      image: "/images/hero/NexaLabPOS.jpeg",
+      link: "https://nexapos-frontend-t5mk.onrender.com/",
+      image: nexaposImage,
     },
     {
       title: "NexaEDU",
