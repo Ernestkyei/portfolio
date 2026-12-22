@@ -17,7 +17,7 @@ export default function ProductsShowcase() {
       subtitle: "School Management",
       status: "Live",
       desc: "A complete school management system for private schools and academies. Simplify student enrollment, attendance, grading, fee collection, and day-to-day administration in one platform. Dedicated parent portals make it easier to follow student progress, while clear records help staff and school leaders stay organised.",
-      link: "https://nexalab.com/products/edu",
+      link: "https://nexaedu-frontend.onrender.com/",
       image: nexeduImage,
     },
   ];
