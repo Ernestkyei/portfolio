@@ -3,10 +3,10 @@ const experience = [
     positions: [
       {
         title: 'Founder & CEO',
-        company: 'NexaLab Technologies',
+        company: 'NexaFlow I.T. Enterprise',
         period: 'Mar 2019 – Present',
         description:
-          'Founded and lead NexaLab Technologies, a registered Ghanaian software development and digital solutions business. Responsible for business strategy, software product development, client engagement, and technical operations. Lead the development and delivery of digital solutions, including NexaPOS, a point-of-sale platform, and NexaEDU, an education management system. Also oversee database administration, IT infrastructure, system maintenance, and application deployment.',
+          'Founded and lead NexaFlow Technologies, a registered Ghanaian software development and digital solutions business. Responsible for business strategy, software product development, client engagement, and technical operations. Lead the development and delivery of digital solutions, including NexaPOS, a point-of-sale platform, and NexaEDU, an education management system. Also oversee database administration, IT infrastructure, system maintenance, and application deployment.',
       },
     ],
   },

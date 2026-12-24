@@ -1,4 +1,3 @@
-
 import { ArrowUpRight } from "lucide-react";
 import nexaposImage from "../assets/NEXAPOS.jpeg";
 import nexeduImage from "../assets/NEXAEDU.jpeg";
@@ -32,7 +31,7 @@ export default function ProductsShowcase() {
           </h2>
 
           <p className="mt-4 text-base text-white/60 leading-relaxed font-medium">
-            At NexaLab Technologies, we build practical, scalable software
+            At NexaFlow Technologies, we build practical, scalable software
             that helps businesses and schools simplify everyday work. Our
             products bring essential tools into one place, reduce manual
             tasks, and give teams clearer information to support better

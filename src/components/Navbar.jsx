@@ -1,7 +1,6 @@
-
 import { useState } from 'react';
 import { Menu, X } from 'lucide-react';
-import NexaLabLogo from '../assets/nexalab-logo.svg';
+import NexaFlowLogo from '../assets/nexaflow-it-enterprise-dark.svg';
 
 const navLinks = [
   'About',
@@ -28,10 +27,10 @@ const Navbar = () => {
       <div className="max-w-7xl mx-auto px-6 sm:px-8 w-full flex items-center justify-between">
 
         {/* Logo */}
-        <a href="#about" aria-label="NexaLab Technologies home" onClick={closeMenu}>
+        <a href="#about" aria-label="NexaFlow Technologies home" onClick={closeMenu}>
           <img
-            src={NexaLabLogo}
-            alt="NexaLab Technologies"
+            src={NexaFlowLogo}
+            alt="NexaFlow Technologies"
             className="h-12 w-auto"
           />
         </a>

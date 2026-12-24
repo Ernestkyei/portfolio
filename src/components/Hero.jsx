@@ -1,4 +1,3 @@
-
 import ErnestImage from '../assets/Ernest.jpg'
 
 const Hero = () => (
@@ -22,7 +21,7 @@ const Hero = () => (
 
           {/* Professional Title */}
           <p className="text-xl sm:text-2xl text-[#14a39d] font-medium mb-6">
-            Founder &amp; CEO, NexaLab Technologies
+            Founder &amp; CEO, NexaFlow I.T Enterprise,
           </p>
 
           {/* Professional Introduction */}
@@ -43,13 +42,18 @@ const Hero = () => (
             testing, and deployment.
           </p>
 
-          <p className="animate-fade-up delay-300 text-white/60 leading-relaxed mb-8 font-light">
-            Through NexaLab Technologies, I also lead the development of
-            digital solutions for businesses, schools, and organisations.
-            My goal is to use technology to simplify complex processes,
-            improve operational efficiency, and create software products
-            that address real-world challenges.
-          </p>
+        
+              <p className="animate-fade-up delay-300 text-white/60 leading-relaxed mb-8 font-light">
+                Through NexaFlow I.T. Enterprise, I lead the development of
+                practical digital solutions that help businesses, schools, and
+                organisations improve the way they operate. My work includes
+                developing software products such as NexaPOS, a point-of-sale
+                and business management platform, and NexaEDU, a school
+                management system. Through these solutions, I aim to simplify
+                everyday processes, strengthen operational efficiency, and
+                address practical technology needs.
+              </p>
+
 
           {/* Professional Highlights */}
           <div className="animate-fade-up delay-300 flex flex-wrap gap-x-6 gap-y-3 mb-10 text-sm text-white/50 font-light">
@@ -86,7 +90,7 @@ const Hero = () => (
           <div className="w-full max-w-[380px] aspect-square rounded-full overflow-hidden bg-white border-2 border-[#2f5a1c] shadow-[0_0_80px_rgba(34,197,94,0.25)]">
             <img
               src={ErnestImage}
-              alt="Ernest Nkansah Kyei - Full Stack Software Engineer and Founder of NexaLab Technologies"
+              alt="Ernest Nkansah Kyei - Full Stack Software Engineer and Founder of NexaFlow Technologies"
               className="w-full h-full object-cover object-top"
             />
           </div>
